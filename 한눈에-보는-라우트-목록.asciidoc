@@ -34,3 +34,4 @@ cancel_owner_registration GET    /owners/cancel(.:format)        devise/registra
                    mypage GET    /mypage(.:format)               mypage#account
            mypage_account GET    /mypage/account(.:format)       mypage#account
       mypage_manage_store GET    /mypage/manage_store(.:format)  mypage#manage_store
+       transfer_menu_name GET    /transfer/menu_name(.:format)   transfer#menu_name
