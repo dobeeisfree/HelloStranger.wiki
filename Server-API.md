@@ -1,8 +1,8 @@
 # c9 test
 - request-url : https://hello-stranger-dobeeisfree.c9users.io/api
 
-- input : 안드로이드 요청
-- return : c9 서버의 output
+- input : 안드로이드 요청(request)
+- return : c9 서버의 output(response)
 - description : 해당 api의 설명
 
 - HTTP methods : `GET`
